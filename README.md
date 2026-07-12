@@ -33,19 +33,3 @@ The software is divided into three main stages:
 - Steel mounting panel
 - Custom 3D-printed parts
 
-## Installation
-
-### Requirements
-
-- Python 3.14
-- MIDI-compatible keyboard
-- Arduino UNO
-- Visual Studio C++ Build Tools may be required to compile `python-rtmidi`
-
-### Setup
-
-Clone the repository:
-
-```powershell
-git clone https://github.com/OceanWing1444/Jambot-IDEMaker2026.git
-cd Jambot-IDEMaker2026
