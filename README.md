@@ -1,6 +1,6 @@
 # Jambot — IDE Maker 2026
 
-Jambot is a piano-playing robot made by Anish, Brian, and Sanjith for the finals of the IDE Maker 2026 robotics competition.
+Jambot is a piano-playing robot made by Anish, Brian, and Sanjith.
 
 It listens to a melody played by a human, generates a musical continuation, and physically performs the response on an electronic keyboard. The project explores human–robot co-creation and how AI and robotics can support musical improvisation and participation.
 
